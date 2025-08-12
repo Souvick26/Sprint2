@@ -1,0 +1,28 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 11, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 101.3 s <<< FAILURE! -- in TestSuite
+com.cab.cucumber.runners.TestNGRunner.runScenario["Booking with invalid data", "Booking Functionality Validation"](5) -- Time elapsed: 9.220 s <<< FAILURE!
+java.lang.AssertionError: Booking did not fail as expected! expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.cab.cucumber.definitions.BookingStepDefinitions.booking_should_fail(BookingStepDefinitions.java:62)
+	at ✽.Booking should fail(file:///C:/Users/91933/eclipse-workspace/AgileQADelivery-TTP1QESA2520-Group6.zip_expanded/AgileQADelivery-TTP1QESA2520-Group6/src/test/java/com/cab/cucumber/features/Booking.feature:29)
+
+com.cab.cucumber.runners.TestNGRunner.runScenario["Booking with invalid data", "Booking Functionality Validation"](6) -- Time elapsed: 9.042 s <<< FAILURE!
+java.lang.AssertionError: Booking did not fail as expected! expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.cab.cucumber.definitions.BookingStepDefinitions.booking_should_fail(BookingStepDefinitions.java:62)
+	at ✽.Booking should fail(file:///C:/Users/91933/eclipse-workspace/AgileQADelivery-TTP1QESA2520-Group6.zip_expanded/AgileQADelivery-TTP1QESA2520-Group6/src/test/java/com/cab/cucumber/features/Booking.feature:29)
+
+com.cab.cucumber.runners.TestNGRunner.runScenario["Booking with invalid data", "Booking Functionality Validation"](7) -- Time elapsed: 9.890 s <<< FAILURE!
+java.lang.AssertionError: Booking did not fail as expected! expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.cab.cucumber.definitions.BookingStepDefinitions.booking_should_fail(BookingStepDefinitions.java:62)
+	at ✽.Booking should fail(file:///C:/Users/91933/eclipse-workspace/AgileQADelivery-TTP1QESA2520-Group6.zip_expanded/AgileQADelivery-TTP1QESA2520-Group6/src/test/java/com/cab/cucumber/features/Booking.feature:29)
+

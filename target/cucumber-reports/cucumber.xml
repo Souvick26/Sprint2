@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="162.98" tests="11" skipped="0" failures="3" errors="0" timestamp="2025-08-06T15:58:14.145230800Z">
+<testcase classname="Booking Functionality Validation" name="Booking with row 0 from Excel data" time="18.639">
+<system-out><![CDATA[
+Given User reads booking data from Excel sheet "Sheet1" and row 0...........passed
+When User fills the form using Excel data...................................passed
+And User submits the booking................................................passed
+Then Booking should be successful...........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Booking Functionality Validation" name="Booking with missing required fields - #1.1" time="15.192">
+<system-out><![CDATA[
+Given User is on the booking page...........................................passed
+When User fills the booking form with "", "test@mail.com", "9999988888", "1", "local", "Sedan", "AC", "2025-08-01", "09:00", "one way".passed
+And User submits the booking................................................passed
+Then Error message "Please enter the name" should be displayed..............passed
+]]></system-out>
+</testcase>
+<testcase classname="Booking Functionality Validation" name="Booking with missing required fields - #1.2" time="15.59">
+<system-out><![CDATA[
+Given User is on the booking page...........................................passed
+When User fills the booking form with "Souvick", "", "8888777766", "1", "local", "Micro", "Non-Ac", "2025-08-01", "09:00", "one way".passed
+And User submits the booking................................................passed
+Then Error message "Please enter the email" should be displayed.............passed
+]]></system-out>
+</testcase>
+<testcase classname="Booking Functionality Validation" name="Booking with missing required fields - #1.3" time="15.616">
+<system-out><![CDATA[
+Given User is on the booking page...........................................passed
+When User fills the booking form with "IP", "IP@a.com", "", "2", "long", "Suv", "AC", "2025-08-01", "09:00", "round trip".passed
+And User submits the booking................................................passed
+Then Error message "Please enter the Phone number" should be displayed......passed
+]]></system-out>
+</testcase>
+<testcase classname="Booking Functionality Validation" name="Booking with invalid data - #1.1" time="19.778">
+<failure type="java.lang.AssertionError" message="Booking did not fail as expected! expected [true] but found [false]">
+<![CDATA[java.lang.AssertionError: Booking did not fail as expected! expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.cab.cucumber.definitions.BookingStepDefinitions.booking_should_fail(BookingStepDefinitions.java:59)
+	at ✽.Booking should fail(file:///C:/AUTOMATION/MyWorkSpace/SeleniumWebDriver/Group6%20(1).zip_expanded/AgileQADelivery-TTP1QESA2520-Group6.zip_expanded/AgileQADelivery-TTP1QESA2520-Group6/src/test/java/com/cab/cucumber/features/Booking.feature:29)
+]]>
+</failure>
+<system-out><![CDATA[
+Given User is on the booking page...........................................passed
+When User fills the booking form with "123", "IP@test.com", "9856741526", "2", "local", "Sedan", "AC", "2025-08-05", "12:00", "one way".passed
+And User submits the booking................................................passed
+Then Booking should fail....................................................failed
+]]></system-out>
+</testcase>
+<testcase classname="Booking Functionality Validation" name="Booking with invalid data - #1.2" time="13.825">
+<failure type="java.lang.AssertionError" message="Booking did not fail as expected! expected [true] but found [false]">
+<![CDATA[java.lang.AssertionError: Booking did not fail as expected! expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.cab.cucumber.definitions.BookingStepDefinitions.booking_should_fail(BookingStepDefinitions.java:59)
+	at ✽.Booking should fail(file:///C:/AUTOMATION/MyWorkSpace/SeleniumWebDriver/Group6%20(1).zip_expanded/AgileQADelivery-TTP1QESA2520-Group6.zip_expanded/AgileQADelivery-TTP1QESA2520-Group6/src/test/java/com/cab/cucumber/features/Booking.feature:29)
+]]>
+</failure>
+<system-out><![CDATA[
+Given User is on the booking page...........................................passed
+When User fills the booking form with "Souvick", "ab", "9999999999", "2", "long", "Suv", "Non-Ac", "2025-08-06", "15:00", "round trip".passed
+And User submits the booking................................................passed
+Then Booking should fail....................................................failed
+]]></system-out>
+</testcase>
+<testcase classname="Booking Functionality Validation" name="Booking with invalid data - #1.3" time="13.497">
+<failure type="java.lang.AssertionError" message="Booking did not fail as expected! expected [true] but found [false]">
+<![CDATA[java.lang.AssertionError: Booking did not fail as expected! expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.cab.cucumber.definitions.BookingStepDefinitions.booking_should_fail(BookingStepDefinitions.java:59)
+	at ✽.Booking should fail(file:///C:/AUTOMATION/MyWorkSpace/SeleniumWebDriver/Group6%20(1).zip_expanded/AgileQADelivery-TTP1QESA2520-Group6.zip_expanded/AgileQADelivery-TTP1QESA2520-Group6/src/test/java/com/cab/cucumber/features/Booking.feature:29)
+]]>
+</failure>
+<system-out><![CDATA[
+Given User is on the booking page...........................................passed
+When User fills the booking form with "IP123", "IP@test.com", "123", "2", "long", "Mini", "AC", "2025-08-07", "01:00", "round trip".passed
+And User submits the booking................................................passed
+Then Booking should fail....................................................failed
+]]></system-out>
+</testcase>
+<testcase classname="Cab Service Details Verification" name="Verify different cab type details - #1.1" time="12.859">
+<system-out><![CDATA[
+Given Navigate to Service page..............................................passed
+When User clicks on "Mini" link.............................................passed
+Then "Mini Cars" details should be displayed................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Cab Service Details Verification" name="Verify different cab type details - #1.2" time="12.242">
+<system-out><![CDATA[
+Given Navigate to Service page..............................................passed
+When User clicks on "Micro" link............................................passed
+Then "Micro Cars" details should be displayed...............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Cab Service Details Verification" name="Verify different cab type details - #1.3" time="11.786">
+<system-out><![CDATA[
+Given Navigate to Service page..............................................passed
+When User clicks on "Sedan" link............................................passed
+Then "Sedan Cars" details should be displayed...............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Cab Service Details Verification" name="Verify different cab type details - #1.4" time="11.62">
+<system-out><![CDATA[
+Given Navigate to Service page..............................................passed
+When User clicks on "Suv" link..............................................passed
+Then "Suv Cars" details should be displayed.................................passed
+]]></system-out>
+</testcase>
+</testsuite>
